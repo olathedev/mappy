@@ -1,0 +1,147 @@
+.geocode-search {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.geocode-search-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.geocode-search-input {
+  width: 100%;
+  padding: 12px 16px;
+  padding-right: 48px;
+  font-size: 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.geocode-search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.geocode-search-spinner {
+  position: absolute;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #e2e8f0;
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.geocode-search-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  max-height: 400px;
+  overflow-y: auto;
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  list-style: none;
+  margin: 0;
+  padding: 4px;
+  z-index: 1000;
+}
+
+.geocode-search-item {
+  padding: 12px 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background-color 0.15s ease;
+}
+
+.geocode-search-item:hover,
+.geocode-search-item.selected {
+  background-color: #f1f5f9;
+}
+
+.geocode-search-item-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.geocode-search-item-label {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.geocode-search-item-coords {
+  font-size: 11px;
+  color: #94a3b8;
+  font-family: 'Monaco', 'Menlo', monospace;
+}
+
+.geocode-search-error {
+  margin-top: 8px;
+  padding: 12px;
+  background-color: #fee2e2;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  color: #991b1b;
+  font-size: 14px;
+}
+
+.geocode-search-empty {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  padding: 16px;
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  z-index: 1000;
+}
+
+/* Scrollbar styling for dropdown */
+.geocode-search-dropdown::-webkit-scrollbar {
+  width: 8px;
+}
+
+.geocode-search-dropdown::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.geocode-search-dropdown::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.geocode-search-dropdown::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
